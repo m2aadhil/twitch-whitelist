@@ -1,6 +1,5 @@
 @@||api.twitch.tv^
 @@||assets.twitch.tv^
-@@||canary.passport.twitch.tv^
 @@||clips-media-assets2.twitch.tv^
 @@||cvp.twitch.tv^
 @@||d1v8493p60f7at.cloudfront.net^
